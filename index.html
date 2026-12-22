@@ -84,10 +84,20 @@
   <!-- Navigation Bar -->
   <nav class="fixed top-0 left-0 w-full z-50 bg-burgundy-dark/95 backdrop-blur-md border-b border-gold/20 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
-      <a href="#" class="flex flex-col">
-        <span class="font-serif text-2xl tracking-[0.2em] text-cream font-semibold uppercase hover:text-gold transition-colors">Ara the Witch</span>
-        <span class="text-[9px] tracking-[0.3em] text-gold uppercase font-light">Esoteric Expert</span>
-      </a>
+      <a href="#" class="flex items-center gap-3 group">
+  <!-- Logo -->
+  <img 
+    src="logo.png" 
+    alt="Ara The Witch Logo" 
+    class="h-12 w-12 object-contain"
+  />
+
+  <!-- Stacked Text -->
+  <div class="flex flex-col">
+    <span class="font-serif text-2xl tracking-[0.2em] text-cream font-semibold uppercase group-hover:text-gold transition-colors">Ara The Witch</span>
+    <span class="text-[9px] tracking-[0.3em] text-gold uppercase font-light">Esoteric Expert</span>
+  </div>
+</a>
 
       <!-- Desktop Links -->
       <div class="hidden md:flex items-center space-x-10 text-xs tracking-[0.2em] uppercase font-light">
