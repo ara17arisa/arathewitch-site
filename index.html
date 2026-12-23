@@ -126,6 +126,23 @@
  <header class="relative min-h-screen flex items-center candle-glow px-6 lg:px-12 pt-28 pb-16 overflow-hidden">
   <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
 
+    <!-- Left Vertical Scroll Rail -->
+  <a
+    id="scroll-rail-link"
+    href="#about"
+    aria-label="Scroll to About section"
+    class="hidden xl:flex fixed left-6 top-1/2 -translate-y-1/2 z-20 flex-col items-center gap-4 text-cream-muted hover:text-gold transition-colors group"
+  >
+    <span
+      id="scroll-rail-text"
+      class="text-[10px] uppercase tracking-[0.35em] font-light"
+      style="writing-mode: vertical-rl; transform: rotate(180deg);"
+    >
+      Scroll to Descend
+    </span>
+    <span class="w-px h-14 bg-gold/40 group-hover:bg-gold transition-colors"></span>
+    <span id="scroll-rail-arrow" class="text-xs leading-none" aria-hidden="true">&darr;</span>
+  </a>
     <!-- Left Column: Existing Title & Badge -->
     <div class="lg:col-span-6 text-left space-y-6">
       <!-- Eyebrow with horizontal rule -->
