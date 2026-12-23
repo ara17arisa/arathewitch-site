@@ -123,31 +123,46 @@
   </nav>
 
   <!-- Hero Section -->
-  <header class="relative min-h-screen flex items-center justify-center candle-glow px-6 pt-28 pb-16 overflow-hidden">
-    <div class="max-w-4xl mx-auto text-center space-y-6 relative z-10">
-      
-      <div class="inline-flex items-center space-x-3 px-4 py-1.5 rounded-full border border-gold/30 bg-burgundy-card/60 backdrop-blur-sm text-gold text-xs tracking-[0.25em] uppercase">
+ <header class="relative min-h-screen flex items-center candle-glow px-6 lg:px-12 pt-28 pb-16 overflow-hidden">
+  <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
+
+    <!-- Left Column: Existing Title & Badge -->
+    <div class="lg:col-span-6 text-center lg:text-left space-y-6">
+      <div class="inline-flex items-center space-x-3 px-4 py-1.5 rounded-full border border-gold/30 bg-burgundy-card/60 backdrop-blur">
         <i class="fa-solid fa-compass text-[10px]"></i>
         <span>Structural Analysis • Evolutionary Esotericism</span>
       </div>
 
-      <!-- Main Title Block (Tighter letter spacing & exact block alignment) -->
-      <div class="flex flex-col items-center pt-2">
+      <div class="flex flex-col items-center lg:items-start pt-2">
         <h1 class="font-serif text-5xl sm:text-7xl font-normal tracking-[0.06em] uppercase text-cream leading-none">
           Ara the Witch
         </h1>
-        
+
         <div class="w-full max-w-[420px] sm:max-w-[500px] space-y-1 mt-4">
-          <div class="font-serif text-lg sm:text-2xl text-cream uppercase font-normal tracking-[0.18em] text-center">
+          <div class="font-serif text-lg sm:text-2xl text-cream uppercase font-normal tracking-[0.18em] text-center lg:text-left">
             ESOTERIC EXPERT
           </div>
-          <div class="font-serif text-base sm:text-xl text-gold uppercase font-normal tracking-[0.06em] text-center">
+          <div class="font-serif text-base sm:text-xl text-gold uppercase font-normal tracking-[0.06em] text-center lg:text-left">
             ASTROTAROTMATRIX
           </div>
         </div>
       </div>
 
-      <div class="w-16 h-px bg-gold/50 mx-auto my-4"></div>
+      <div class="w-16 h-px bg-gold/50 mx-auto lg:mx-0 my-4"></div>
+    </div>
+
+    <!-- Right Column: Moon Lotus Artwork -->
+    <div class="lg:col-span-6 relative flex items-center justify-center">
+      <img
+        src="moon-lotus.PNG"
+        alt="Full Moon and Lotus Artwork"
+        class="w-full max-w-[540px] h-auto object-contain select-none pointer-events-none"
+        style="-webkit-mask-image: radial-gradient(circle, #000 62%, transparent 98%); mask-image: radial-gradient(circle, #000 62%, transparent 98%);"
+      />
+    </div>
+
+  </div>
+</header>
 
       <p class="text-sm sm:text-base text-cream-muted max-w-2xl mx-auto font-light leading-relaxed tracking-wide">
         Deconstructing the geometry of your natal chart, Matrix of Destiny numerology channels, and tarot archetypes into an objective, actionable blueprint for personal sovereignty.
