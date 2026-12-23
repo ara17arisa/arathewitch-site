@@ -123,68 +123,84 @@
   </nav>
 
   <!-- Hero Section -->
- <header class="relative min-h-screen flex items-center candle-glow px-6 lg:px-12 pt-28 pb-16 overflow-hidden">
-  <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
-
+ <!-- Hero Section -->
+  <header class="relative min-h-screen flex items-center candle-glow px-6 lg:px-12 pt-28 pb-16 overflow-hidden">
     <!-- Left Vertical Scroll Rail -->
-  <a
-    id="scroll-rail-link"
-    href="#about"
-    aria-label="Scroll to About section"
-    class="hidden xl:flex fixed left-6 top-1/2 -translate-y-1/2 z-20 flex-col items-center gap-4 text-cream-muted hover:text-gold transition-colors group"
-  >
-    <span
-      id="scroll-rail-text"
-      class="text-[10px] uppercase tracking-[0.35em] font-light"
-      style="writing-mode: vertical-rl; transform: rotate(180deg);"
+    <a
+      id="scroll-rail-link"
+      href="#about"
+      aria-label="Scroll to About section"
+      class="hidden xl:flex fixed left-6 top-1/2 -translate-y-1/2 z-20 flex-col items-center gap-4 text-cream-muted hover:text-gold transition-colors group"
     >
-      Immerse Deeper
-    </span>
-    <span class="w-px h-14 bg-gold/40 group-hover:bg-gold transition-colors"></span>
-    <span id="scroll-rail-arrow" class="text-xs leading-none" aria-hidden="true">&darr;</span>
-  </a>
-    <!-- Left Column: Existing Title & Badge -->
-    <div class="lg:col-span-6 text-left space-y-6">
-      <!-- Eyebrow with horizontal rule -->
-      <div class="flex items-center gap-4">
-        <span class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-cream/80 font-light whitespace-nowrap">
-          AstroTarot &amp; The Cosmic Matrix
-        </span>
-        <span class="h-px w-16 sm:w-24 bg-gold/45"></span>
+      <span
+        id="scroll-rail-text"
+        class="text-[10px] uppercase tracking-[0.35em] font-light"
+        style="writing-mode: vertical-rl; transform: rotate(180deg);"
+      >
+        Scroll to Descend
+      </span>
+      <span class="w-px h-14 bg-gold/40 group-hover:bg-gold transition-colors"></span>
+      <span id="scroll-rail-arrow" class="text-xs leading-none" aria-hidden="true">&darr;</span>
+    </a>
+
+    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-center relative z-10">
+
+      <!-- Left Column: Existing Title & Badge -->
+      <div class="lg:col-span-6 xl:col-span-5 text-left space-y-6">
+        <!-- Eyebrow with horizontal rule -->
+        <div class="flex items-center gap-4">
+          <span class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-cream/80 font-light whitespace-nowrap">
+            AstroTarot &amp; The Cosmic Matrix
+          </span>
+          <span class="h-px w-16 sm:w-24 bg-gold/45"></span>
+        </div>
+
+        <!-- Main Display Title -->
+        <h1 class="font-serif text-5xl sm:text-6xl lg:text-[4.5rem] font-normal tracking-[0.01em] text-cream leading-[1.04]">
+          Ara the Witch
+        </h1>
+
+        <!-- Editorial Subtitle -->
+        <h2 class="font-serif text-2xl sm:text-3xl lg:text-[2rem] font-normal text-cream/95 leading-[1.22] max-w-xl">
+          Where Celestial Geometry Meets Ancient Philosophy
+        </h2>
+
+        <!-- Supporting Copy -->
+        <p class="font-sans text-sm sm:text-base text-cream/75 font-light leading-relaxed max-w-md pt-1">
+          Synthesizing astrology, tarot, and esoteric matrix systems into grounded, dynamic practices. An invitation to unearth your inherent alignment.
+        </p>
+
+        <!-- Action Row -->
+        <div class="flex flex-wrap items-center gap-6 pt-3">
+          <a
+            href="#portal"
+            class="inline-flex items-center gap-3 px-6 py-3 border border-gold/50 text-cream text-sm tracking-[0.04em] hover:border-gold hover:text-gold transition-colors"
+          >
+            <span>Explore the Matrix</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+
+          <a
+            href="#framework"
+            class="inline-flex items-center gap-2 text-sm text-cream/75 hover:text-gold transition-colors"
+          >
+            <span>Our Philosophy</span>
+            <span class="text-[10px]" aria-hidden="true">&#9662;</span>
+          </a>
+        </div>
       </div>
 
-      <!-- Main Display Title -->
-      <h1 class="font-serif text-5xl sm:text-6xl lg:text-[4.5rem] font-normal tracking-[0.01em] text-cream leading-[1.04]">
-        Ara the Witch
-      </h1>
+      <!-- Right Column: Massive Moon Lotus Artwork -->
+      <div class="lg:col-span-6 xl:col-span-7 relative flex items-center justify-center lg:justify-end">
+        <img
+          src="moon-lotus.PNG"
+          alt="Full Moon and Lotus Artwork"
+          class="w-full max-w-[620px] lg:max-w-[660px] xl:max-w-[700px] h-auto object-contain select-none pointer-events-none transform lg:scale-105"
+        />
+      </div>
 
-      <!-- Editorial Subtitle -->
-      <h2 class="font-serif text-2xl sm:text-3xl lg:text-[2rem] font-normal text-cream/95 leading-[1.22] max-w-xl">
-        Where Celestial Geometry Meets Ancient Philosophy
-      </h2>
-
-      <!-- Supporting Copy -->
-      <p class="font-sans text-sm sm:text-base text-cream/75 font-light leading-relaxed max-w-md pt-1">
-        Synthesizing astrology, tarot, and esoteric matrix systems into grounded, dynamic practices. An invitation to unearth your inherent alignment.
-      </p>
-
-      <!-- Action Row -->
-      <div class="flex flex-wrap items-center gap-6 pt-3">
-        <a
-          href="#portal"
-          class="inline-flex items-center gap-3 px-6 py-3 border border-gold/50 text-cream text-sm tracking-[0.04em] hover:border-gold hover:text-gold transition-colors"
-        >
-          <span>Explore the Matrix</span>
-          <span aria-hidden="true">&rarr;</span>
-        </a>
-
-        <a
-          href="#framework"
-          class="inline-flex items-center gap-2 text-sm text-cream/75 hover:text-gold transition-colors"
-        >
-          <span>Our Philosophy</span>
-          <span class="text-[10px]" aria-hidden="true">&#9662;</span>
-        </a>
+    </div>
+  </header>
       </div>
     </div>
 
